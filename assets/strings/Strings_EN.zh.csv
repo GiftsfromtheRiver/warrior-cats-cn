@@ -132,7 +132,7 @@ STR_DESC_QUIT,你将退出游戏。确定吗？
 STR_DESC_RESTART_GAME,确定要重新开始吗？
 STR_TITTLE_CREDITS,制作人员名单
 STR_CREDITS_FONTS,本游戏使用了以下来自 Google Fonts 的字体：Amarante、Catamaran 和 Noto Sans。
-STR_CREDITS_LEGALTEXT,版权所有 © 2026 Working Partners Ltd（Coolabi 旗下公司）。保留所有权利。Warrior Cats 是欧盟的注册商标，并受其他地区的商标权保护。
+STR_CREDITS_LEGALTEXT,© 2026 Trailmark Games LLC。保留所有权利。版权所有 © 2026 Working Partners Ltd（Coolabi 旗下公司）。保留所有权利。Warrior Cats 是欧盟的注册商标，并受其他地区的商标权保护。所有商标均为其各自所有者的财产。
 STR_CREDITS_BAMTANG_JOB01,开发
 STR_CREDITS_BAMTANG_TITLE,Bamtang Games
 STR_CREDITS_BAMTANG_JOB02,创意总监
@@ -4715,7 +4715,7 @@ QST_Sleep.Deputy.OnRest.Message.Main7,又一个四分之一月亮过去。武士
 QST_Sleep.Leader.OnRest.Message.Main9,日子奔涌而过。每一次日出，危险都更近一分。
 QST_Sleep.Apprentice.OnRest.Message.Unique1,月亮升起又落下。学徒离成为武士更近了一步。
 QST_Sleep.Warrior.OnRest.Message.RankUp2,连副族长也必须休息。
-QST_Sleep.Deputy.OnRest.Message.RankUp3,月亮模糊成一片。该让族群看看，你究竟是怎样的族长。
+QST_Sleep.Deputy.OnRest.Message.RankUp3,月亮匆匆流逝。该让族群看看，你究竟是怎样的族长。
 QST_Sleep.Leader.OnRest.Message.Unique3,战斗已胜。危险退去。星辰在呼唤。
 QST_Sleep.Apprentice.OnRest.Message.RankUp,一夜静默守候。学徒如今已是武士。
 QST_Sleep.Apprentice.Return.1,你看上去精神多了！听了我的话，是不是很庆幸？
@@ -8902,3 +8902,9 @@ STR_ONLINE_GOT_INVITATION,一位好友邀请你一同游玩！与头衔为“在
 STR_TUTORIAL_SKIRMISH_0,你可以向其他玩家发起挑战！去找遭遇战猫谈谈吧。
 STR_TUTORIAL_HELP_45,添加好友
 STR_TUTORIAL_HELP_DESC_45,与在线好友猫交谈，选择“我想邀请好友”，即可查看所在平台的好友列表。邀请之后，他们会出现在“我想拜访好友的巢穴”下，也会出现在遭遇战模式中。
+STR_SETTINGS_MOUSE_SMOOTHING,鼠标平滑
+STR_SETTINGS_MOUSE_CAMERA_SENSITIVITY_X,鼠标水平灵敏度
+STR_SETTINGS_MOUSE_CAMERA_SENSITIVITY_Y,鼠标垂直灵敏度
+STR_SETTINGS_MOUSE_MAP_ZOOM_SENSITIVITY,鼠标地图缩放灵敏度
+STR_SETTINGS_MOUSE_MAP_MOVE_SENSITIVITY,鼠标地图移动灵敏度
+STR_SETTINGS_MOVEMENT_AFFECTS_CAMERA,镜头跟随（仅鼠标）

@@ -1,14 +1,14 @@
 {
   "mod": {
     "name": "Warrior Cats: Clans of the Forest 简体中文汉化",
-    "version": "0.1.4"
+    "version": "0.1.5"
   },
   "generator": "wrc-cn/tools/install/installer.py",
   "files": [
     {
       "name": "pakchunk0-Windows_P.pak",
-      "size": 8323198,
-      "sha256": "0e1d111dda9b632c11202123138a9791a94b0abfe8d611909470eb6f89fc8159",
+      "size": 8323667,
+      "sha256": "4903d8e89a3be8f32752c0d57bdd1251cfa2aaeb72bfd4730534c326a61c2a17",
       "pak_entries": [
         "WRC-CN-ModMarker.txt",
         "Wrc/Content/Art/UXD/Fonts/Amarante/Amarante-Regular.ufont",
